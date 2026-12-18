@@ -1,4 +1,4 @@
-## ***THIS IS A PERSONAL FOK to preserve content should the upstream ever be taken down***
+## ***THIS IS A PERSONAL FORK to preserve content should the upstream ever be taken down***
 It is sync'ed hourly and the main brach will never be edited.  This is for my own archival purposes 
 
 ## Overview
