@@ -1,4 +1,4 @@
-## ***THIS IS A PERSONAL FOK to preeerve content should the upstream ever be taken down***
+## ***THIS IS A PERSONAL FOK to preserve content should the upstream ever be taken down***
 It is sync'ed hourly and the main brach will never be edited
 
 VMware software is used worldwide to host hundreds of millions of virtual machines. This repository contains technical security guidance, code samples, and other information for system design, hardening, and compliance work. This guidance focuses on VMware Cloud Foundation and VMware vSphere Foundation.
